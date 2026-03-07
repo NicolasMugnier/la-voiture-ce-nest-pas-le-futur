@@ -1,0 +1,89 @@
+{
+  "couts": {
+    "voiture": {
+      "annuel": 6000,
+      "detail": "Achat, assurance, carburant, entretien, stationnement",
+      "source": "ADEME 2023"
+    },
+    "alternatives": [
+      { "label": "Vélo + TC (urbain)", "annuel": 600 },
+      { "label": "Vélo électrique + TC", "annuel": 1200 },
+      { "label": "Covoiturage + TC", "annuel": 1800 }
+    ]
+  },
+  "espace": {
+    "voiture_garee_m2": 12,
+    "velo_m2": 1,
+    "part_espace_urbain_voiture_pct": 50,
+    "source": "Cerema 2022"
+  },
+  "vitesse": {
+    "voiture_ville_kmh": 18,
+    "velo_kmh": 15,
+    "tc_kmh": 20,
+    "marche_kmh": 5,
+    "source": "ADEME — vitesse porte à porte en ville"
+  },
+  "sante": {
+    "morts_route_2023": 3170,
+    "blesses_graves_2023": 16000,
+    "pollution_air_morts_par_an": 40000,
+    "source": "Sécurité routière & Santé publique France 2023"
+  },
+  "contextes": {
+    "urbain": {
+      "label": "En ville",
+      "alternatives": [
+        { "label": "Vélo", "description": "Idéal pour moins de 10 km, rapide et économique." },
+        { "label": "Transports en commun", "description": "Métro, bus, tram — souvent plus rapide que la voiture aux heures de pointe." },
+        { "label": "Marche", "description": "Pour moins de 2 km, le plus simple." },
+        { "label": "Trottinette / vélo en libre-service", "description": "Pour les trajets spontanés." }
+      ]
+    },
+    "periurbain": {
+      "label": "En périphérie",
+      "alternatives": [
+        { "label": "Vélo électrique", "description": "Étend le rayon d'action jusqu'à 30 km sans effort." },
+        { "label": "Covoiturage domicile-travail", "description": "Divisez les coûts et les émissions à deux." },
+        { "label": "Car express / RER", "description": "De plus en plus développés autour des grandes villes." }
+      ]
+    },
+    "rural": {
+      "label": "À la campagne",
+      "alternatives": [
+        { "label": "Télétravail", "description": "Supprime le trajet le plus fréquent." },
+        { "label": "Covoiturage", "description": "Des plateformes locales existent dans presque toutes les régions." },
+        { "label": "Vélo électrique", "description": "Viable pour les bourgs et petites villes." },
+        { "label": "Mutualisation du véhicule", "description": "Auto-partage entre voisins, une voiture pour plusieurs foyers." }
+      ]
+    }
+  },
+  "idees_recues": [
+    {
+      "mythe": "J'en ai besoin pour aller travailler.",
+      "realite": "60% des trajets domicile-travail font moins de 10 km — une distance parfaite à vélo. Le covoiturage couvre l'essentiel du reste."
+    },
+    {
+      "mythe": "Les transports en commun, c'est trop lent.",
+      "realite": "En ville, la voiture roule en moyenne à 18 km/h (bouchons inclus). Le vélo fait 15 km/h, le bus 20 km/h. La différence est souvent infime."
+    },
+    {
+      "mythe": "Le vélo, c'est dangereux.",
+      "realite": "La voiture tue 3 170 personnes par an en France. Rouler à vélo dans une ville avec des aménagements cyclables est statistiquement plus sûr que de conduire."
+    },
+    {
+      "mythe": "Je vis à la campagne, je n'ai pas le choix.",
+      "realite": "Le télétravail, le covoiturage et le vélo électrique changent la donne. Et posséder une voiture ne signifie pas forcément l'utiliser pour chaque trajet."
+    },
+    {
+      "mythe": "La voiture électrique règle le problème.",
+      "realite": "Elle réduit les émissions à l'usage, mais ne résout pas l'espace urbain, les accidents, la sédentarité ou la dépendance à l'automobile."
+    }
+  ],
+  "actions": [
+    { "label": "Calculer l'empreinte de vos déplacements", "url": "https://agirpourlatransition.ademe.fr/particuliers/bureau/deplacements/calculer-empreinte-carbone-voiture" },
+    { "label": "Trouver les aides à l'achat d'un vélo", "url": "https://www.veloenville.fr/aides-achat-velo" },
+    { "label": "Carte des pistes cyclables", "url": "https://www.openstreetmap.org" },
+    { "label": "Covoiturage du quotidien", "url": "https://www.blablacardaily.com" }
+  ]
+}

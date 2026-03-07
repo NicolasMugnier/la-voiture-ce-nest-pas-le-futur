@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La voiture, ce n'est pas le futur</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>La voiture,<br>ce n'est pas le futur.</h1>
+      <p>En France, la voiture représente 80% des déplacements du quotidien.<br>Et si on réfléchissait ensemble à la suite ?</p>
+      <a href="#couts" class="btn">Découvrir</a>
+    </div>
+  </section>
+
+  <!-- COUTS -->
+  <section id="couts" class="section">
+    <h2>Le vrai coût de la voiture</h2>
+    <p class="section-intro">Posséder une voiture coûte en moyenne <strong id="cout-voiture">…</strong> € par an. Comparez avec les alternatives :</p>
+    <div id="cout-cards" class="cards"></div>
+    <p class="source" id="cout-source"></p>
+  </section>
+
+  <!-- ESPACE & VITESSE -->
+  <section class="section alt-bg">
+    <h2>Des chiffres qui surprennent</h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-number" id="stat-espace"></span>
+        <span class="stat-label">m² occupés par une voiture garée, contre 1 m² pour un vélo</span>
+        <span class="stat-source" id="stat-espace-source"></span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" id="stat-vitesse"></span>
+        <span class="stat-label">km/h — vitesse réelle d'une voiture en ville (bouchons inclus)</span>
+        <span class="stat-source" id="stat-vitesse-source"></span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" id="stat-morts"></span>
+        <span class="stat-label">morts sur les routes françaises en 2023</span>
+        <span class="stat-source" id="stat-sante-source"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEXTES -->
+  <section id="alternatives" class="section">
+    <h2>Les alternatives — et chez moi ?</h2>
+    <p class="section-intro">Sélectionnez votre situation pour voir les options concrètes :</p>
+    <div class="context-tabs">
+      <button class="tab-btn active" data-context="urbain">En ville</button>
+      <button class="tab-btn" data-context="periurbain">En périphérie</button>
+      <button class="tab-btn" data-context="rural">À la campagne</button>
+    </div>
+    <div id="alternatives-list" class="alternatives-list"></div>
+  </section>
+
+  <!-- IDEES RECUES -->
+  <section id="idees" class="section alt-bg">
+    <h2>Les idées reçues</h2>
+    <div id="accordion" class="accordion"></div>
+  </section>
+
+  <!-- ACTIONS -->
+  <section id="actions" class="section">
+    <h2>Passer à l'action</h2>
+    <p class="section-intro">Des outils concrets pour changer ses habitudes :</p>
+    <ul id="actions-list" class="actions-list"></ul>
+  </section>
+
+  <footer>
+    <p>Sources : ADEME, Cerema, Sécurité routière, Santé publique France.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
