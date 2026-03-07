@@ -81,8 +81,7 @@
     }
   ],
   "actions": [
-    { "label": "Calculer l'empreinte de vos déplacements", "url": "https://agirpourlatransition.ademe.fr/particuliers/bureau/deplacements/calculer-empreinte-carbone-voiture" },
-    { "label": "Trouver les aides à l'achat d'un vélo", "url": "https://www.veloenville.fr/aides-achat-velo" },
+    { "label": "Calculer l'empreinte de vos déplacements", "url": "https://agirpourlatransition.ademe.fr/particuliers/evaluer-son-impact/calculer-empreinte-carbone/calculer-emissions-carbone-trajets" },
     { "label": "Carte des pistes cyclables", "url": "https://www.openstreetmap.org" },
     { "label": "Covoiturage du quotidien", "url": "https://www.blablacardaily.com" }
   ]
